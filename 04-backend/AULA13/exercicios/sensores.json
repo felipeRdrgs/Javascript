@@ -1,0 +1,20 @@
+[
+  {
+    "codigo": 1001,
+    "tipo": "temperatura",
+    "leituraAtual": 40.8,
+    "status": "Operando"
+  },
+  {
+    "codigo": 1002,
+    "tipo": "pressao",
+    "leituraAtual": 6,
+    "status": "Operando"
+  },
+  {
+    "codigo": 1003,
+    "tipo": "temperatura",
+    "leituraAtual": 140.9,
+    "status": "Alerta!"
+  }
+]

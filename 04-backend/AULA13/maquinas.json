@@ -1,0 +1,20 @@
+[
+  {
+    "id": 101,
+    "nome": "Torno mecanico universal",
+    "setor": "usinagem",
+    "operacional": true
+  },
+  {
+    "id": 102,
+    "nome": "fresadora ferramenteira",
+    "setor": "usinagem",
+    "operacional": false
+  },
+  {
+    "id": 101,
+    "nome": "prensa hidraulica 50T",
+    "setor": "estamparia",
+    "operacional": true
+  }
+]

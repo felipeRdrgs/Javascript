@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nome": "teclado",
+    "qtd": 90
+  },
+  {
+    "id": 1,
+    "nome": "mouse",
+    "qtd": 30
+  },
+  {
+    "id": 1,
+    "nome": "monitor",
+    "qtd": 50
+  }
+]

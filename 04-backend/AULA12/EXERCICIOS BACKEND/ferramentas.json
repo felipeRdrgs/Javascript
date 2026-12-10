@@ -1,0 +1,12 @@
+[
+  {
+    "nome": "chave",
+    "quantidade": 12,
+    "custoUnitario": 67
+  },
+  {
+    "nome": "fenda",
+    "quantidade": 67,
+    "custoUnitario": 3
+  }
+]

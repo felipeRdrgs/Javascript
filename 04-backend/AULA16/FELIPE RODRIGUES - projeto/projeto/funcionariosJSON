@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nome": "felipe",
+    "idade": 16,
+    "funcao": "desenvolvedor"
+  },
+  {
+    "id": 2,
+    "nome": "roger",
+    "idade": 45,
+    "funcao": "administração"
+  },
+  {
+    "id": 3,
+    "nome": "creuza",
+    "idade": 37,
+    "funcao": "qualidade"
+  },
+  {
+    "id": 4,
+    "nome": "marcela",
+    "idade": 24,
+    "funcao": "recepçao"
+  }
+]
