@@ -1,0 +1,10 @@
+{
+  "name": "estudos-javascript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exercícios de estudo de JavaScript com Node.js",
+  "type": "commonjs",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}

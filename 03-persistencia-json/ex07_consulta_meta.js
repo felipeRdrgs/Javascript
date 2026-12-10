@@ -1,6 +1,7 @@
 const fs = require("fs");
+const path = require("path");
 
-const dados = fs.readFileSync("producao.json", "utf8");
+const dados = fs.readFileSync(path.join(__dirname, "producao.json"), "utf8");
 const maquinas = JSON.parse(dados);
 
 let maquinasMeta = 0;

@@ -1,7 +1,8 @@
 const fs = require("fs");
+const path = require("path");
 
 try {
-    const dados = fs.readFileSync("temperaturas.json", "utf8");
+    const dados = fs.readFileSync(path.join(__dirname, "temperaturas.json"), "utf8");
     const temperaturas = JSON.parse(dados);
 
 for (let temperatura of temperaturas.temperaturas) {

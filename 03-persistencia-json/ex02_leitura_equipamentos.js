@@ -1,7 +1,8 @@
 const fs = require('fs');
+const path = require('path');
 
-if (fs.existsSync('equipamentos.json')) {
-    const equipamentosJSON = fs.readFileSync('equipamentos.json', 'utf-8');
+if (fs.existsSync(path.join(__dirname, 'equipamentos.json'))) {
+    const equipamentosJSON = fs.readFileSync(path.join(__dirname, 'equipamentos.json'), 'utf-8');
     const equipamentos = JSON.parse(equipamentosJSON);
 
     const maquinasParadas = equipamentos.filter(equipamento => !equipamento.operacional);

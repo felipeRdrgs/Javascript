@@ -1,4 +1,5 @@
 const fs = require('fs');
+const path = require('path');
 
 const equipamentos = [
   { codigo: 1,
@@ -19,5 +20,5 @@ const equipamentos = [
 ];
 const equipamentosJSON = JSON.stringify(equipamentos, null, 2);
 
-fs.writeFileSync('equipamentos.json', equipamentosJSON);
+fs.writeFileSync(path.join(__dirname, 'equipamentos.json'), equipamentosJSON);
 console.log(`Dados salvos com sucesso! ${equipamentos.length} equipamentos registrados.`);

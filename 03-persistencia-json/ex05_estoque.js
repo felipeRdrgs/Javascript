@@ -1,6 +1,7 @@
 const fs = require("fs");
+const path = require("path");
 
-const dados = fs.readFileSync("materiais.json", "utf8");
+const dados = fs.readFileSync(path.join(__dirname, "materiais.json"), "utf8");
 const materiais = JSON.parse(dados);
 
 let totalUnidades = 0;

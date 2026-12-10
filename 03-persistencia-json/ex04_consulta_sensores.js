@@ -1,7 +1,8 @@
 const fs = require('fs');
+const path = require('path');
 
 const sensores = JSON.parse(
-    fs.readFileSync('Monitoramento.json', 'utf8')
+    fs.readFileSync(path.join(__dirname, 'monitoramento.json'), 'utf8')
 );
 
 console.log('=== TODOS OS SENSORES ===');

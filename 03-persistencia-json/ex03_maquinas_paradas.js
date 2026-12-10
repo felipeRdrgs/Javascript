@@ -1,6 +1,7 @@
 const fs = require('fs');
+const path = require('path');
 
-const dados = JSON.parse(fs.readFileSync('Equipamentos.json', 'utf8'));
+const dados = JSON.parse(fs.readFileSync(path.join(__dirname, 'equipamentos.json'), 'utf8'));
 
 let totalParadas = 0;
 
