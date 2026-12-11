@@ -9,7 +9,7 @@ Repositório de exercícios práticos de JavaScript executados com Node.js. O co
 | 1. Fundamentos | [`01-fundamentos/`](01-fundamentos/) | Entrada de dados, variáveis, operadores, condicionais, laços e médias. |
 | 2. Revisão e funções | [`02-revisao/`](02-revisao/) | Problemas de revisão, arrays, objetos, funções e módulos CommonJS. |
 | 3. Persistência com JSON | [`03-persistencia-json/`](03-persistencia-json/) | Arquivos JSON, leitura e escrita com `fs`, filtros, relatórios e tratamento de erros. |
-| 4. Aulas de backend | [`04-backend/`](04-backend/) | Exercícios com Node.js, arquivos JSON e leitura/escrita de dados. |
+| 4. Aulas de backend | [`04-backend/`](04-backend/) | Exercícios com Node.js, leitura e escrita de JSON e operações sobre registros. |
 
 ## Conteúdo por exercício
 
@@ -47,6 +47,7 @@ Repositório de exercícios práticos de JavaScript executados com Node.js. O co
 - `AULA12/EXERCICIOS BACKEND/` — registro de sensores e ferramentas, criação de relatório de inspeção e uso de JSON.
 - `AULA7/`, `AULA13/` e `AULA14/` — conjuntos de dados de produtos, manutenção, sensores e máquinas.
 - `AULA16/` — enunciado e dados de exemplo para um exercício de cadastro de funcionários; os arquivos `cadastro.js` e `consulta.js` não vieram no ZIP.
+- `AULA17/` — exercícios de leitura, busca, relatório, inclusão, atualização e remoção de máquinas usando JavaScript e JSON.
 - `AULA6/somativa/` — uma cópia da página HTML da somativa. O desafio de cálculo de produção não foi repetido, pois a mesma atividade já está em `01-fundamentos/exercicio1.js`.
 - Consulte [`04-backend/README.md`](04-backend/README.md) para instruções, deduplicação e observações sobre os arquivos recebidos.
 

@@ -1,12 +1,13 @@
 # Aulas de backend — Node.js e JSON
 
-Este diretório reúne os arquivos únicos do `BACKEND.zip` que não estavam no repositório. Os nomes e a estrutura das pastas das aulas foram preservados.
+Este diretório reúne materiais de aulas de backend recebidos em diferentes arquivos ZIP. Os nomes e a estrutura das pastas foram preservados para manter a organização original das atividades.
 
 ## Conteúdo
 
 - `AULA12/EXERCICIOS BACKEND/` contém três programas: gravar sensores em JSON, cadastrar ferramentas pelo terminal e gerar um relatório de inspeção. Eles praticam `fs.writeFile`, `JSON.stringify`, arrays/objetos, laços e `every()`.
 - `AULA7/`, `AULA13/` e `AULA14/` contêm arquivos JSON de exemplo para produtos, manutenção, sensores e máquinas.
 - `AULA16/FELIPE RODRIGUES - projeto/projeto/` contém o README do exercício de cadastro e o arquivo de dados `funcionariosJSON` (sem extensão, como veio no ZIP; o README da atividade menciona `funcionarios.json`). `cadastro.js` e `consulta.js` não estavam no ZIP recebido.
+- `AULA17/` reúne exercícios com máquinas e JSON: leitura de dados, busca por ID, relatórios, inclusão com validação, atualização e remoção de registros. `maquinas.json` contém os dados usados nos exemplos; `aula9.js` e `aula10.js` vieram vazios.
 - `AULA6/somativa/somativa_html/index.html` é uma atividade HTML da somativa. A cópia idêntica que também aparecia em outra pasta do ZIP foi omitida.
 
 ## Executar os exercícios da Aula 12
@@ -21,6 +22,10 @@ node exercicio3_inspecao.js
 ```
 
 Os programas de gravação podem substituir os JSON com o mesmo nome na pasta ao serem executados.
+
+## Aula 17 — registros de máquinas
+
+Os scripts da `AULA17/` trabalham com `maquinas.json` ao lado dos arquivos JavaScript. As atividades passam por leitura, busca, relatórios e operações de inclusão, atualização e remoção. Alguns exemplos gravam mudanças no arquivo JSON; use uma cópia se quiser preservar os dados originais.
 
 ## O que foi deduplicado
 
